@@ -1,23 +1,15 @@
 class Solution {
     public int maxArea(int[] height) {
+        int n = height.length;
+        int res=0;
+        int left=0;
+        int right=n-1;
 
-        int left = 0;
-        int right = height.length - 1;
-        int res = 0;
-
-        while (left < right) {
-
-            int width = right - left;
-            int h = Math.min(height[left], height[right]);
-
-            int area = width * h;
-            res = Math.max(res, area);
-
-            if (height[left] < height[right]) {
-                left++;
-            } else {
-                right--;
-            }
+        while(left<right){
+            int curr = Math.abs((Math.min(height[right],height[left])) * (right-left));
+            res = Math.max(curr,res);
+            if(height[left]<height[right]) left++;
+            else right--;
         }
 
         return res;

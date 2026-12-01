@@ -17,6 +17,7 @@ A collection of LeetCode questions .
 | [0018-4sum](https://github.com/ayush-patel624/DSA/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ayush-patel624/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/ayush-patel624/DSA/tree/master/0027-remove-element) |
+| [0036-valid-sudoku](https://github.com/ayush-patel624/DSA/tree/master/0036-valid-sudoku) |
 | [0042-trapping-rain-water](https://github.com/ayush-patel624/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/ayush-patel624/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/ayush-patel624/DSA/tree/master/0053-maximum-subarray) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions .
 | ------- |
 | [0001-two-sum](https://github.com/ayush-patel624/DSA/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ayush-patel624/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0036-valid-sudoku](https://github.com/ayush-patel624/DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/ayush-patel624/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/ayush-patel624/DSA/tree/master/0076-minimum-window-substring) |
 | [0139-word-break](https://github.com/ayush-patel624/DSA/tree/master/0139-word-break) |
@@ -338,6 +340,7 @@ A collection of LeetCode questions .
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/ayush-patel624/DSA/tree/master/0036-valid-sudoku) |
 | [0064-minimum-path-sum](https://github.com/ayush-patel624/DSA/tree/master/0064-minimum-path-sum) |
 | [0174-dungeon-game](https://github.com/ayush-patel624/DSA/tree/master/0174-dungeon-game) |
 | [1254-number-of-closed-islands](https://github.com/ayush-patel624/DSA/tree/master/1254-number-of-closed-islands) |

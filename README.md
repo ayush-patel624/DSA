@@ -27,6 +27,7 @@ A collection of LeetCode questions .
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/ayush-patel624/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/ayush-patel624/DSA/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ayush-patel624/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0128-longest-consecutive-sequence](https://github.com/ayush-patel624/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/ayush-patel624/DSA/tree/master/0139-word-break) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayush-patel624/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0174-dungeon-game](https://github.com/ayush-patel624/DSA/tree/master/0174-dungeon-game) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions .
 | [0036-valid-sudoku](https://github.com/ayush-patel624/DSA/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/ayush-patel624/DSA/tree/master/0049-group-anagrams) |
 | [0076-minimum-window-substring](https://github.com/ayush-patel624/DSA/tree/master/0076-minimum-window-substring) |
+| [0128-longest-consecutive-sequence](https://github.com/ayush-patel624/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/ayush-patel624/DSA/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/ayush-patel624/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush-patel624/DSA/tree/master/0142-linked-list-cycle-ii) |
@@ -457,6 +459,7 @@ A collection of LeetCode questions .
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/ayush-patel624/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [1254-number-of-closed-islands](https://github.com/ayush-patel624/DSA/tree/master/1254-number-of-closed-islands) |
 | [2948-make-lexicographically-smallest-array-by-swapping-elements](https://github.com/ayush-patel624/DSA/tree/master/2948-make-lexicographically-smallest-array-by-swapping-elements) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ayush-patel624/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |

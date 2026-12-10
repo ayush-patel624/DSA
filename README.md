@@ -122,6 +122,7 @@ A collection of LeetCode questions .
 | [0139-word-break](https://github.com/ayush-patel624/DSA/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/ayush-patel624/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush-patel624/DSA/tree/master/0142-linked-list-cycle-ii) |
+| [0146-lru-cache](https://github.com/ayush-patel624/DSA/tree/master/0146-lru-cache) |
 | [0202-happy-number](https://github.com/ayush-patel624/DSA/tree/master/0202-happy-number) |
 | [0217-contains-duplicate](https://github.com/ayush-patel624/DSA/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/ayush-patel624/DSA/tree/master/0219-contains-duplicate-ii) |
@@ -541,6 +542,7 @@ A collection of LeetCode questions .
 | [0141-linked-list-cycle](https://github.com/ayush-patel624/DSA/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/ayush-patel624/DSA/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/ayush-patel624/DSA/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/ayush-patel624/DSA/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/ayush-patel624/DSA/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/ayush-patel624/DSA/tree/master/0876-middle-of-the-linked-list) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/ayush-patel624/DSA/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
@@ -678,6 +680,7 @@ A collection of LeetCode questions .
 ## Design
 |  |
 | ------- |
+| [0146-lru-cache](https://github.com/ayush-patel624/DSA/tree/master/0146-lru-cache) |
 | [0981-time-based-key-value-store](https://github.com/ayush-patel624/DSA/tree/master/0981-time-based-key-value-store) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayush-patel624/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ayush-patel624/DSA/tree/master/1357-apply-discount-every-n-orders) |
@@ -701,4 +704,8 @@ A collection of LeetCode questions .
 |  |
 | ------- |
 | [0239-sliding-window-maximum](https://github.com/ayush-patel624/DSA/tree/master/0239-sliding-window-maximum) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/ayush-patel624/DSA/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->

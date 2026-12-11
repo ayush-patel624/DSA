@@ -1,4 +1,3 @@
-
 class ListNode {
     int key, val;
     ListNode next, prev;

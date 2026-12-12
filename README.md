@@ -581,6 +581,7 @@ A collection of LeetCode questions .
 | [0032-longest-valid-parentheses](https://github.com/ayush-patel624/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ayush-patel624/DSA/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/ayush-patel624/DSA/tree/master/0143-reorder-list) |
+| [0155-min-stack](https://github.com/ayush-patel624/DSA/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/ayush-patel624/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/ayush-patel624/DSA/tree/master/0844-backspace-string-compare) |
 | [0856-score-of-parentheses](https://github.com/ayush-patel624/DSA/tree/master/0856-score-of-parentheses) |
@@ -681,6 +682,7 @@ A collection of LeetCode questions .
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/ayush-patel624/DSA/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/ayush-patel624/DSA/tree/master/0155-min-stack) |
 | [0981-time-based-key-value-store](https://github.com/ayush-patel624/DSA/tree/master/0981-time-based-key-value-store) |
 | [1352-product-of-the-last-k-numbers](https://github.com/ayush-patel624/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/ayush-patel624/DSA/tree/master/1357-apply-discount-every-n-orders) |

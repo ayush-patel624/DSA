@@ -32,6 +32,7 @@ A collection of LeetCode questions .
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/ayush-patel624/DSA/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/ayush-patel624/DSA/tree/master/0128-longest-consecutive-sequence) |
 | [0139-word-break](https://github.com/ayush-patel624/DSA/tree/master/0139-word-break) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/ayush-patel624/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/ayush-patel624/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/ayush-patel624/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0174-dungeon-game](https://github.com/ayush-patel624/DSA/tree/master/0174-dungeon-game) |
@@ -158,6 +159,7 @@ A collection of LeetCode questions .
 | [0002-add-two-numbers](https://github.com/ayush-patel624/DSA/tree/master/0002-add-two-numbers) |
 | [0062-unique-paths](https://github.com/ayush-patel624/DSA/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/ayush-patel624/DSA/tree/master/0070-climbing-stairs) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/ayush-patel624/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0202-happy-number](https://github.com/ayush-patel624/DSA/tree/master/0202-happy-number) |
 | [0279-perfect-squares](https://github.com/ayush-patel624/DSA/tree/master/0279-perfect-squares) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/ayush-patel624/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -595,6 +597,7 @@ A collection of LeetCode questions .
 | [0032-longest-valid-parentheses](https://github.com/ayush-patel624/DSA/tree/master/0032-longest-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/ayush-patel624/DSA/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/ayush-patel624/DSA/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/ayush-patel624/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/ayush-patel624/DSA/tree/master/0155-min-stack) |
 | [0678-valid-parenthesis-string](https://github.com/ayush-patel624/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0844-backspace-string-compare](https://github.com/ayush-patel624/DSA/tree/master/0844-backspace-string-compare) |

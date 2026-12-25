@@ -341,6 +341,7 @@ A collection of LeetCode questions .
 | [0617-merge-two-binary-trees](https://github.com/ayush-patel624/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/ayush-patel624/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/ayush-patel624/DSA/tree/master/1254-number-of-closed-islands) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayush-patel624/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ayush-patel624/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Knapsack Problem
@@ -488,6 +489,7 @@ A collection of LeetCode questions .
 | [0543-diameter-of-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ayush-patel624/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ayush-patel624/DSA/tree/master/0617-merge-two-binary-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ayush-patel624/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/2673-make-costs-of-paths-equal-in-a-binary-tree) |
 ## Depth-First Search
@@ -503,6 +505,7 @@ A collection of LeetCode questions .
 | [0617-merge-two-binary-trees](https://github.com/ayush-patel624/DSA/tree/master/0617-merge-two-binary-trees) |
 | [0672-bulb-switcher-ii](https://github.com/ayush-patel624/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1254-number-of-closed-islands](https://github.com/ayush-patel624/DSA/tree/master/1254-number-of-closed-islands) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [1992-find-all-groups-of-farmland](https://github.com/ayush-patel624/DSA/tree/master/1992-find-all-groups-of-farmland) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ayush-patel624/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/ayush-patel624/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -518,6 +521,7 @@ A collection of LeetCode questions .
 | [0543-diameter-of-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/0543-diameter-of-binary-tree) |
 | [0572-subtree-of-another-tree](https://github.com/ayush-patel624/DSA/tree/master/0572-subtree-of-another-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ayush-patel624/DSA/tree/master/0617-merge-two-binary-trees) |
+| [1448-count-good-nodes-in-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/1448-count-good-nodes-in-binary-tree) |
 | [2265-count-nodes-equal-to-average-of-subtree](https://github.com/ayush-patel624/DSA/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 | [2673-make-costs-of-paths-equal-in-a-binary-tree](https://github.com/ayush-patel624/DSA/tree/master/2673-make-costs-of-paths-equal-in-a-binary-tree) |
 ## Sliding Window

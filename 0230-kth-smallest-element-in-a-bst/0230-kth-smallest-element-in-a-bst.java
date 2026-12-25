@@ -14,23 +14,20 @@
  * }
  */
 class Solution {
-    void helper(TreeNode root , int k , PriorityQueue<Integer> pq ){
+    int count=0;
+    int ans=-1;
+    void helper(TreeNode root , int k ){
         if(root==null) return ;
-
-        helper(root.left,k,pq);
-        if(pq.size()<k){
-            pq.add(root.val);
-        }else{
-            if(root.val < pq.peek()){
-                pq.remove();
-                pq.add(root.val);
-            }
+        helper(root.left,k);
+        count++;
+        if(count==k){
+            ans=root.val;
+            return;
         }
-        helper(root.right,k,pq);
+        helper(root.right,k);
     }
     public int kthSmallest(TreeNode root, int k) {
-        PriorityQueue<Integer> pq = new PriorityQueue<Integer>(Collections.reverseOrder());
-        helper(root,k,pq);
-        return pq.remove();
+        helper(root,k);
+        return ans;
     }
 }

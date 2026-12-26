@@ -23,7 +23,7 @@ class Solution {
 
         ans = Math.max(ans , left+right+root.val);
 
-        return root.val+left+right;
+        return root.val + Math.max(left,right);
     }
     public int maxPathSum(TreeNode root) {
         helper(root);

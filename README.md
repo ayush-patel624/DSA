@@ -26,6 +26,7 @@ A collection of LeetCode questions .
 | [0064-minimum-path-sum](https://github.com/ayush-patel624/DSA/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/ayush-patel624/DSA/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/ayush-patel624/DSA/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/ayush-patel624/DSA/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/ayush-patel624/DSA/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/ayush-patel624/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/ayush-patel624/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -393,6 +394,7 @@ A collection of LeetCode questions .
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/ayush-patel624/DSA/tree/master/0078-subsets) |
 | [0287-find-the-duplicate-number](https://github.com/ayush-patel624/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0672-bulb-switcher-ii](https://github.com/ayush-patel624/DSA/tree/master/0672-bulb-switcher-ii) |
 | [1386-cinema-seat-allocation](https://github.com/ayush-patel624/DSA/tree/master/1386-cinema-seat-allocation) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions .
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/ayush-patel624/DSA/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/ayush-patel624/DSA/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/ayush-patel624/DSA/tree/master/0494-target-sum) |
 ## Longest Common Subsequence
 |  |

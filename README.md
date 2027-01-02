@@ -21,6 +21,7 @@ A collection of LeetCode questions .
 | [0033-search-in-rotated-sorted-array](https://github.com/ayush-patel624/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/ayush-patel624/DSA/tree/master/0036-valid-sudoku) |
 | [0039-combination-sum](https://github.com/ayush-patel624/DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/ayush-patel624/DSA/tree/master/0040-combination-sum-ii) |
 | [0042-trapping-rain-water](https://github.com/ayush-patel624/DSA/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/ayush-patel624/DSA/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/ayush-patel624/DSA/tree/master/0053-maximum-subarray) |
@@ -447,6 +448,7 @@ A collection of LeetCode questions .
 | ------- |
 | [0022-generate-parentheses](https://github.com/ayush-patel624/DSA/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/ayush-patel624/DSA/tree/master/0039-combination-sum) |
+| [0040-combination-sum-ii](https://github.com/ayush-patel624/DSA/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/ayush-patel624/DSA/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/ayush-patel624/DSA/tree/master/0494-target-sum) |
 ## Longest Common Subsequence
